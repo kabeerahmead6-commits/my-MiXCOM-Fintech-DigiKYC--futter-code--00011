@@ -4,8 +4,8 @@ import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 
 // === உங்கள் Supabase Backend விவரங்களை இங்கே நிரப்பவும் ===
-const String kBackendBaseUrl = 'https://YOUR_PROJECT_ID.supabase.co';
-const String kBackendPublicKey = 'YOUR_SUPABASE_ANON_KEY';
+const String kBackendBaseUrl = 'https://bwowvsrcehixusbkhctv.supabase.co';
+const String kBackendPublicKey = 'sb_publishable_ohZfbMRrAR2GwR-GtytDhA_WZ0ZknTK';
 
 const Color kBrandBlue = Color(0xFF1A56DB);
 const Color kDeepNavy = Color(0xFF0F294A);
